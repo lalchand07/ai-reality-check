@@ -1,63 +1,63 @@
-College students get a free Pro plan for one year. Learn more
-Not on a paid plan yet? Choose an option below to unlock Gemini Omni, Daily Brief, and more.
+Choose a plan that is right for you.
+Cancel anytime. By subscribing, you agree to terms for Google One , YouTube , and offers . See how Google handles data .
 Get everyday help from Google AI to tackle tasks at work, school or home.
 $0 / month with a Google Account
 Your personal, proactive and powerful AI Assistant
-Varying access to 3.1 Pro
 Image generation and editing
 Access to our AI creative studio to create cinematic scenes and stories, including limited access to Nano Banana Pro.
 Research and writing assistant
 15 GB of cloud storage across Gmail, Drive, and Photos
+Includes Gemini 4 Hydrogen
 Get more access to new and powerful features to boost your productivity and creativity.
 Get 2x higher usage access than Free
-Get 2x higher usage limits 2 than Free and access to more features like video generation and Daily Brief.
+Access to Gemini 4 Hydrogen
+Get double the usage limits 1 than Free and access to more features like video generation and Daily Brief.
 Get 200 Google Flow Credits to use across our AI creative studio to create cinematic scenes and stories with access to Gemini Omni Flash and custom tool creation.
 More access to Nano Banana in Search.
 Research and writing assistant with more Audio Overviews, notebooks, and more
 Gemini in Gmail, Vids, and more
 Access Gemini directly in Google apps
+Access Chrome auto browse to help complete tasks for you
 400 GB of cloud storage across Gmail, Drive, and Photos
-Google AI Plus is available in more than 160 countries and territories - see full list of countries .
 Get higher access to new and powerful features to boost your productivity and creativity.
 Get 4x higher usage access than Free
-Get 4x higher usage limits 2 than Free and access to more features like video generation and Daily Brief.
+Access to Gemini 4 Hydrogen
+Get four times higher usage limits 1 than Free and access to more features like video generation and Daily Brief.
 Get 1,000 Google Flow Credits to use across our AI creative studio to create cinematic scenes and stories with access to Gemini Omni Flash and custom tool creation.
-Higher access to Gemini 3 Pro, Deep Search, agentic capabilities, and more.
-Higher limits to our asynchronous coding agent for software developers
+Access to Gemini 4 Carbon and Gemini 4 Neon, higher access to Nano Banana, agentic capabilities, and more.
 Entry rate limits to agent model in Google Antigravity, our agentic development platform
 Research and writing assistant with 5x more Audio Overviews, notebooks, and more
 Gemini in Gmail, Docs, Vids, and more
 Access Gemini directly in Google apps
-Google Home Premium (Standard plan) 5
+Google Home Premium (Standard plan) 4
 30 days of event history and Gemini features
-Access Chrome auto browse to help complete tasks for you
-YouTube Premium Lite plan 6
+Expanded access to Chrome auto browse to help complete tasks for you
+YouTube Premium Lite individual plan 7
 Most videos ad-free, offline, and in the background
 5 TB of cloud storage across Gmail, Drive, and Photos
-Google AI Pro is available in more than 150 countries and territories - see full list of countries .
 Unlock the highest level of access to the best of Google AI and exclusive features.
 $99.99 / month: 5x higher usage limits vs. AI Pro
 $199.99 / month: 20x higher usage limits vs. AI Pro
 Everything in Google AI Pro and:
-Get up to 20x higher usage limits 2 in Gemini than the Pro plan, plus first access to advanced features like Deep Think and Gemini Spark (in select countries ).
+Highest access to Gemini 4 Carbon
+Highest access to Gemini 4 Neon
+Highest access to Gemini 4 Hydrogen
+Get up to 20x higher usage limits 1 in Gemini than the Pro plan, plus first access to advanced features like Tasks in Gemini (in select countries ).
 Get 10,000 or 25,000 Google Flow Credits to use across our AI creative studio to create cinematic scenes and stories with access to Gemini Omni Flash and custom tool creation.
-Highest access to Gemini 3 Pro, Deep Search, agentic capabilities, and more.
-Highest limits to our asynchronous coding agent for software developers
+Highest access to Gemini 4 Carbon, Gemini 4 Neon, Nano Banana, agentic capabilities, and more.
 Ultra 5x: Higher rate limits to agent model in Google Antigravity, our agentic development platform
 Ultra 20x: Highest rate limits to agent model in Google Antigravity, our agentic development platform
 Highest limits and best model capabilities
 Gemini in Gmail, Docs, Vids, and more
 Highest limits to Gemini directly in Google apps
-Google Home Premium (Advanced plan) 5
+Google Home Premium (Advanced plan) 4
 24/7 video history, event descriptions, and more
 Highest access to Chrome auto browse to help complete tasks for you
 Create and explore interactive worlds in realtime with our breakthrough Genie 3 world model
-YouTube Premium individual plan 8
-YouTube ad-free, offline, and in the background
+YouTube Premium family plan 8
+YouTube ad-free, offline, and in the background for you and up to 5 household members.
 Cloud storage starting at 20 TB across Gmail, Drive, and Photos
-Google AI Ultra is available in more than 150 countries — see full list of countries .
-YouTube Premium individual plan is available in over 40 countries — see full list of countries .
-Looking for AI solutions for your business or work account? Try Gemini Enterprise app
+Google AI Plus, Pro, and Ultra plans are available in more than 150 countries and territories — see full list of countries . Age restrictions, language availability, system requirements and other restrictions may apply. Your Google Account gives you 15 GB of storage, which is included as part of the total storage offered in Google One plans.
 Unlock your creative potential with our leading capabilities
 Write the scene you want to watch
 Generate high quality videos with our video generation models. Simply describe what you have in mind and watch your ideas come to life in motion– whether you're creating for fun, sharing with friends, or adding a dynamic element to your projects. Just describe it and Gemini will create it.
@@ -93,28 +93,115 @@ Starting at 20 TB of Google One storage
 Keep your memories and files backed up with starting at 20 TB of storage to use across Google Drive, Gmail, and Google Photos. Plus, enjoy more benefits across Google products.
 Immerse yourself in more of your favorite content, ad-free. Enjoy YouTube and YouTube Music ad-free, offline, and in the background.
 Frequently asked questions
-Level-up your Gemini app experience by upgrading to the Pro plan. Unlock new and powerful features to tackle complex tasks and projects.
-Get more access to our most capable models, like 3.1 Pro, and powerful features, like Deep Research and a 1M token context window. Also, unlock a limited trial of Veo 3.1 Lite, our video generation model that prioritizes speed and efficiency.
-Our Google AI Pro plan is available for over 18 users and also includes:
-Gemini in Gmail, Docs, and more
-You also need a personal Google Account that you manage on your own.
-Get the best of Gemini by upgrading to the Ultra plan. Unlock the highest level of access to our most powerful features like video generation with Veo 3.1, Deep Research, audio overviews, and our most capable AI models, like 3.1 Pro. You’ll also get priority access to try our newest AI innovations as they become available, including Agent Mode.
-Google AI Ultra includes everything in Google AI Pro, plus more. Google AI Ultra is available for over 18 users and also includes:
-Gemini in Gmail, Docs, and more
-Starting at 20 TB of cloud storage
-You also need a personal Google Account that you manage on your own.
-Will Google AI Pro work in the Gemini mobile app?
-Yes, however, there might be some feature differences between the Gemini mobile app and Gemini web app. How to upgrade
-If you want to manage your Google AI subscription in the mobile app, tap your profile picture to access the Settings menu.
+What is included in Google AI plans?
+There are three Google AI plans that users can subscribe to: Google AI Plus, Google AI Pro, and Google AI Ultra.
+Google AI Plus gives you more access to Google AI, including:
+Gemini app with access to Gemini 4 Hydrogen and limited access to Gemini Omni Flash 9
+Google Flow with more access to Gemini Omni Flash 9
+Gemini Notebook with more access
+More access to Tasks in Gemini 10
+400 GB of storage for Google Photos, Drive, and Gmail
+Google AI Pro gives you everything in Plus, with expanded access to Google AI, and:
+Gemini app with access to Gemini 4 Neon and access to Gemini Omni Flash 9
+Google Flow with expanded limits to Gemini Omni Flash 9
+AI Studio with expanded limits to prototype, experiment, and build with our Gemini 4 Neon model and Nano Banana Pro. 16
+YouTube Premium Lite individual 7 plan
+Gemini Notebook with expanded access
+Google Search: 3 Get access to the Gemini 4 Carbon model in AI Mode
+Google Search: Early access to Personal Intelligence in AI Mode (US only)
+Google Antigravity: Expanded rate limits and access to Gemini 4 Neon in Google Antigravity, our agentic development platform
+Google Colab 17 : Get expanded access to powerful accelerators and longer runtimes with 200 compute units per month
+More Remix generations and Veo 3 9 photo-to-video generations in Google Photos (US only)
+Gemini in Gmail, Docs, Vids, and more
+Google Home Premium Standard: 30 days of event history and Gemini features. Included in all markets where Google Home Premium is available. Learn more
+Access to Tasks in Gemini 10
+5 TB of storage for Google Photos, Drive, and Gmail
+Other premium member benefits
+Google AI Ultra gives you a higher level of access to everything in Google AI Pro, as well as:
+Gemini app with higher access to Gemini 4 Carbon and Gemini 4 Neon for frontier performance in complex workflows, plus access to Gemini Omni Flash 9
+Google Flow with higher limits to Gemini Omni Flash 9
+AI Studio with higher limits to prototype, experiment, and build with our Gemini 4 Carbon and Gemini 4 Neon models and Nano Banana Pro. 16
+Project Genie 5 is available in more than 140 countries - see full list of countries . Only available with a Google AI Ultra plan.
+YouTube Premium Family 8 plan
+Google Search: 3 Higher access to the Gemini 4 Carbon model in AI Mode
+Google Antigravity: Higher rate limits and access to Gemini 4 Carbon and Gemini 4 Neon in Google Antigravity, our agentic development platform
+Google Colab 17 : Get higher access to powerful accelerators and longer runtimes with 2,000 compute units per month
+Highest Remix generations and Veo 3 9 photo-to-video generations in Google Photos (US only)
+Gemini in Gmail, Docs, Vids, and more
+Google Home Premium Advanced: 24/7 video history, event descriptions, and more. Included in all markets where Google Home Premium is available. Learn more
+Higher access to Tasks in Gemini 10
+Cloud storage starting at 20 TB for Google Photos, Drive, and Gmail
+Other premium member benefits
+Google AI Ultra is available in more than 150 countries — see full list of countries .
+Can I share the AI benefits included in Google AI plans?
+Family plan members on a Google AI Pro plan can enjoy AI benefits and features at no extra cost. Learn more .
+How do I use the AI benefits included with Google AI plans?
+When you start a trial or are subscribed to a Google AI plan, you can use the following AI features:
+Gemini app: Access it at gemini.google.com or through the mobile app .
+Generate AI videos in Google Flow and the Gemini app.
+Gemini in Gmail, Docs, Slides, Sheets, and Meet: Capabilities can be used directly within these Google products.
+Gemini Notebook: Access it at notebook.google .
+Gemini with Google Workspace
+Get Gemini together with Workspace productivity suite with business-grade security.
+$14 USD per seat per month
+Brainstorm, create content, analyze information, and generate insights with your secure everyday AI assistant at work
+Get instant insights with Gemini Notebook
+Turn your trusted business files into audio overviews and visual aids with your secure AI research partner
+Boost productivity with built-in AI writing, editing, analysis, and visualization tools right inside Gmail, Docs, Sheets, Slides, and more
+AI notetaking, translated captions, noise cancellation, and recordings
+Get professional email (you@your-company.com), appointment booking pages, and eSignature with Docs and PDFs
+Your company data is not used for AI model training or ads
+2 TB pooled storage per user
+across Drive, Gmail, and Photos
+For Microsoft 365 users and large organizations
+Add Gemini to your existing productivity suite such as Microsoft 365 with enterprise-grade IT controls.
+$30 USD per seat per month
+Higher usage limits for Gemini
+Gemini Notebook for enterprise
+with access to enterprise compliance features
+Securely connect to productivity tools
+such as Microsoft 365, HubSpot, Jira, and more
+Break organizational data silos
+using a library of data source connectors
+with prebuilt Google-made agents
+with our no-code Workflow Builder, or bring in your own agents built with Google’s Agent Development Kit (ADK) or 3rd-party platforms
+Access, create, and manage all your agents
+through a single, centralized workspace view
+Your company data is not used for AI model training or ads with built-in security, VPC-SC, Customer-Managed Encryption Keys (CMEK), and sovereign data boundaries for residency needs
+Up to 75 GiB pooled storage and data indexing per seat
+Leading businesses use Gemini
+Frequently asked questions
+What is Gemini Enterprise and what does it do?
+Gemini Enterprise refers to the editions of Gemini that are built for business use. These editions work across your business apps, email, docs, code, and data to generate content, produce insights, and automate workflows grounded in your business context.
+What are the differences between Gemini Enterprise editions?
+Gemini Enterprise offers multiple editions to fit the unique needs of your organization.
+Business edition : Great for small businesses and teams up to 300—no IT setup needed.
+Standard and Plus editions : Designed for organizations that need stricter security and compliance requirements. Includes higher quota, unlimited seats, and access to third-party agents.
+Who owns the data and does Google use my data for training models?
+Gemini Enterprise Business, Standard and Plus editions are built on Google’s secure-by-design infrastructure, giving you the peace of mind to deploy AI agents across your organization confidently.
+You own your data, not Google
+Your data—including prompts, outputs, and training—isn’t used to train Google models or models for any other customer
+Google never sells customer data to third parties
+Google doesn’t use customer data for advertising
 Cancel anytime. No refunds for partial billing periods, except as required by applicable law. By subscribing, you agree to terms for Google One , Google , and offers . See how Google handles data . Google AI plans and Gemini for Gmail, Docs, and more are only available for ages 18+. Gemini for Gmail, Docs and more is available in select languages . Rate limits may apply .
-1. Google AI Plus, Pro, and Ultra plans are available in more than 140 countries and territories — see full list of countries . Certain AI benefits are only available for those aged 18+. Learn more .
-2. Usage access limits in the Gemini app: For the Gemini app, compute-based usage limits factor in the complexity of your prompt, the features you use, and the length of your chat. Your limit refreshes every 5 hours until you reach your weekly limit. You can extend your limits by purchasing AI credits. To learn more about usage access and how to use AI credits, please visit our Help Center .
-3. Google Flow features may vary by Google AI subscription tier, platform (web vs. mobile), and region. 18+. See Google Flow Help Center for more info.
-4. Gemini 3 Pro model, Nano Banana Pro, and Deep Search in AI Mode are available in select countries — see full list of countries with Gemini 3 Pro in AI Mode and full list of countries with Nano Banana Pro in AI Mode .
-5. Requires Google Home app, Wi-Fi, and internet connection. Features subject to change; available in select countries and languages. Gemini features work independently of Gemini apps. Check responses for accuracy; results may vary.
-6. The YouTube Premium Lite plan included in this bundle won’t activate if you already have an equivalent or YouTube Premium subscription. Learn more . Already have a YouTube membership?
-Learn more about managing memberships .
-7. Project Genie is available in more than 140 countries — see full list of countries . Only available with a Google AI Ultra plan.
-8. YouTube Premium individual plan is available in over 40 countries — see full list of countries .
-9. Jules is an asynchronous coding agent that is currently in beta. To use Jules, you must be 18 years old or older. Only English is officially supported at this time. Capacity is subject to availability and not guaranteed.
+1. Usage access limits in the Gemini app: For the Gemini app, compute-based usage limits factor in the complexity of your prompt, the features you use, and the length of your chat. Your limit refreshes every 5 hours until you reach your weekly limit. You can extend your limits by purchasing AI credits. To learn more about usage access and how to use AI credits, please visit our Help Center .
+2. Google Flow features may vary by Google AI subscription tier, platform (web vs. mobile), and region. 18+. See Google Flow Help Center for more info.
+3. Gemini 4 Carbon model and Nano Banana Pro in AI Mode are available in select countries — see full list of countries with Gemini 4 Carbon in AI Mode and full list of countries with Nano Banana Pro in AI Mode .
+4. Requires Google Home app, Wi-Fi, and internet connection. Features subject to change; available in select countries and languages. Gemini features work independently of Gemini apps. Check responses for accuracy; results may vary.
+5. Project Genie is available in more than 140 countries — see full list of countries . Only available with a Google AI Ultra plan.
+6. Chrome auto browse is available in the US and India. Learn more .
+7. YouTube Premium Lite individual plan is available for Google AI Pro subscribers in select countries – see full list of countries . Age restrictions, language availability, system requirements and other restrictions may apply.
+The YouTube Premium Lite individual plan included in this bundle won’t activate if you already have an equivalent or YouTube Premium subscription. Learn more . Already have a YouTube membership? Learn more about managing memberships .
+8. YouTube Premium Family plan is included in Google AI Ultra in over 100 countries — see full list of countries . Google AI Ultra must be purchased by a family manager to enable YouTube Premium Family sharing, which can only be shared with family members in the same household.
+9. Veo 3.1 is available in more than 140 countries and territories — see full list of countries .
+10. Google AI subscribers get more access to Tasks in Gemini. Availability varies by country – see availability details .
+11. “Take notes for me” in Google Meet is available in select countries — see full list of countries .
+12. Gmail Live and Docs Live is available to Google AI Pro and Ultra subscribers on iOS & Android in the US.
+13. Keep Live is available to Google AI Pro and Ultra subscribers on IOS in the US.
+14. Chrome auto browse is available in the US and India. Learn more .
+15. Deep Search in Google Finance is only available in the US.
+16. The Gemini API Additional Terms of Service and the Google Privacy Policy apply to your use of Google AI Studio. Learn more about data use .
+AI Studio is available in more than 140 countries - see full list of countries . AI Studio is only available for age 18+.
+17. Google Colab is available in select countries — see full list of countries .
+18. Playground is available in select countries. Learn more .
 Change your region and language
